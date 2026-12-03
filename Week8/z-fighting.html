@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Week 8 | Z-fighting</title>
+</head>
+<body>
+  <p>Drag to orbit the planes. At near 0.01 and far 10,000 the colors flicker. At near 0.5 and far 100 the front plane stays red.</p>
+  <p>Logarithmic depth gives distant surfaces more precision, helping the buffer distinguish the two planes even with the wide clipping range.</p>
+  <a href="./index.html">Back to the depth visualizer</a>
+  <script type="module" src="./z-fighting.js"></script>
+</body>
+</html>
